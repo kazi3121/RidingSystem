@@ -1,0 +1,14 @@
+G:\Insha Allah\codecamp\ridingapp\bin\Debug\net9.0\ridingapp.exe
+G:\Insha Allah\codecamp\ridingapp\bin\Debug\net9.0\ridingapp.deps.json
+G:\Insha Allah\codecamp\ridingapp\bin\Debug\net9.0\ridingapp.runtimeconfig.json
+G:\Insha Allah\codecamp\ridingapp\bin\Debug\net9.0\ridingapp.dll
+G:\Insha Allah\codecamp\ridingapp\bin\Debug\net9.0\ridingapp.pdb
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.GeneratedMSBuildEditorConfig.editorconfig
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.AssemblyInfoInputs.cache
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.AssemblyInfo.cs
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.csproj.CoreCompileInputs.cache
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.dll
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\refint\ridingapp.dll
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.pdb
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ridingapp.genruntimeconfig.cache
+G:\Insha Allah\codecamp\ridingapp\obj\Debug\net9.0\ref\ridingapp.dll
